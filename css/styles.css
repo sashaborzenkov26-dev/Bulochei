@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&family=Podkova:wght@400..800&display=swap');
+
+body{
+    -webkit-text-stroke: 0.8px black;
+    background-color: rgb(0, 255, 183);
+    font-family: "Cormorant Infant", serif;
+     font-size: 25px;
+    color: rgb(0, 34, 255);
+    
+    background-image: url("../images/trees.png");
+    background-repeat: repeat;
+}
+
+h1{
+    -webkit-text-stroke: 1.7px black;
+    text-align: center;
+}
+
+h1, li{
+    border: 5px solid rgb(255, 140, 0);
+}
+
+p{
+    border: 5px solid rgb(255, 140, 0);
+    padding-top: 30px;
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+
+    margin-top: 30px;
+    margin-left: 10px;
+    margin-right: 1px;
+    margin-bottom: 10px;
+}
+
+#main_photo{
+    position: fixed;
+}
+
+#leon{
+    position: fixed;
+    right: 30px;
+    bottom: 60px;
+}
